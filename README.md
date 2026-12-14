@@ -1,4 +1,5 @@
 # Incredibly Early Explorations of Calibration of Confidence when Identifying AI-Generated Images
+survey link: [https://github.com/mck-2003/falseconfidence-pilot](https://surveys.mckowalski.org/index.php/378611?lang=en)
 
 # Background:
 There’s volumes of literature about how well humans can identify synthetic media in images. The current consensus in the literature is that humans’ accuracy in identifying synthetic media is approximate to chance (1, 2). While confidence has been gathered as a metric, misalignment in meta-cognitive calibration (high accuracy and low confidence and more importantly, low accuracy and high confidence) are a more recently developing area of study. The goal of this study is to begin building an understand what shape this misalignment takes.
